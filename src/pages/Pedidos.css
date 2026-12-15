@@ -1,0 +1,50 @@
+.pagina-pedidos {
+    padding: 24px;
+}
+
+.cabecalho-pedidos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.cabecalho-pedidos h1 {
+    font-size: 28px;
+    color: #0891b2;
+}
+
+.tabela-pedidos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabela-pedidos th,
+.tabela-pedidos td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.tabela-pedidos th {
+    background-color: #cffafe;
+    color: #155e75;
+}
+
+.tabela-pedidos tbody tr:hover {
+    background-color: #ecfeff;
+}
+
+@media (max-width: 600px) {
+    .cabecalho-pedidos {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .tabela-pedidos th,
+    .tabela-pedidos td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}

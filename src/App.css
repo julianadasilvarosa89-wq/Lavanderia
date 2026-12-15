@@ -1,0 +1,11 @@
+body { margin: 0; font-family: Arial; background: #eaf4ff; }
+.tela { display: flex; }
+.menu { width: 200px; background: #2563eb; color: white; padding: 20px; min-height: 100vh; display: flex; flex-direction: column; gap: 10px; }
+.menu a { color: white; text-decoration: none; padding: 10px; border-radius: 8px; }
+.menu a:hover { background: white; color: #2563eb; }
+.conteudo { flex: 1; padding: 20px; }
+.caixa { background: white; padding: 20px; border-radius: 10px; margin-bottom: 15px; }
+input, select { padding: 10px; margin: 5px 0; width: 100%; border: 1px solid #ccc; border-radius: 8px; }
+button { padding: 10px; border: none; border-radius: 8px; background: #2563eb; color: white; cursor: pointer; }
+table { width: 100%; background: white; border-collapse: collapse; }
+td, th { padding: 10px; border-bottom: 1px solid #eee; text-align: left; }

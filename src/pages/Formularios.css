@@ -1,0 +1,76 @@
+pagina-formulario {
+    padding: 24px;
+    max-width: 600px;
+}
+
+.pagina-formulario h1 {
+    font-size: 26px;
+    color: #0284c7;
+    margin-bottom: 20px;
+}
+
+.formulario-cadastro {
+    background-color: white;
+    padding: 24px;
+    border-radius: 10px;
+    border: 1px solid #bae6fd;
+}
+
+.campo-select {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo-select label {
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: #333;
+}
+
+.campo-select select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.botoes-formulario {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.botao-voltar {
+    background-color: #6c757d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.botao-voltar:hover {
+    background-color: #5a6268;
+}
+
+.barra-filtros {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.barra-filtros input,
+.barra-filtros select {
+    padding: 10px;
+    border: 1px solid #bae6fd;
+    border-radius: 6px;
+    font-size: 15px;
+    min-width: 240px;
+}

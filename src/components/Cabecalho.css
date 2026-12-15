@@ -1,0 +1,11 @@
+abecalho {
+    background-color: #0891b2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.cabecalho h1 {
+    margin: 0;
+    font-size: 26px;
+}
